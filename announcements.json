@@ -1,16 +1,5 @@
 [
   {
-    "id": "NSE_106833561",
-    "source": "NSE",
-    "company": "Reliance Industries Limited",
-    "scrip": "RELIANCE",
-    "headline": "Other Restructuring",
-    "date": "29-Oct-2026 08:55:40",
-    "url": "https://nsearchives.nseindia.com/corporate/kavinavora_29102026084603_SE_29102026.pdf",
-    "summary": "Reliance Industries Limited announced the voluntary strike-off of Hamleys (Franchising) Limited, disclosed under SEBI Regulation 30. The announcement was made as part of regulatory compliance requirements for listed companies.",
-    "saved_at": "2026-10-29T07:41:13.263681"
-  },
-  {
     "id": "NSE_106835241",
     "source": "NSE",
     "company": "Supreme Infrastructure India Limited",
@@ -1164,5 +1153,16 @@
     "url": "https://nsearchives.nseindia.in/corporate/DEVYANI_27112026211601_SE_Intimation_-_Order_pronouncement_DSC.pdf",
     "summary": "The National Company Law Tribunal (Chandigarh Bench) has approved Devyani International Limited's scheme of amalgamation via order dated November 27, 2026, which will take effect upon completion of legal formalities including filing with the Registrar of Companies, Haryana. As the scheme involves the merger of wholly-owned subsidiaries into the company with no fresh equity shares issued, there will be no impact on the company's issued, paid-up, or listed equity share capital.",
     "saved_at": "2026-11-27T22:40:28.425519"
+  },
+  {
+    "id": "NSE_106873454",
+    "source": "NSE",
+    "company": "Smartworks Coworking Spaces Limited",
+    "scrip": "SMARTWORKS",
+    "headline": "Copy of Newspaper Publication",
+    "date": "28-Nov-2026 15:11:03",
+    "url": "https://nsearchives.nseindia.in/corporate/SMARTWORKS_28112026151009_Intimation_NewsPublication.pdf",
+    "summary": "Smartworks Coworking Spaces Limited has notified the Exchange under SEBI Regulation 30 regarding a newspaper publication of a notice of hearing before the Hon'ble NCLT. The announcement serves as an intimation of the published legal notice in accordance with Schedule III requirements.",
+    "saved_at": "2026-11-28T13:23:06.369938"
   }
 ]
