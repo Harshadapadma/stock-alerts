@@ -1,38 +1,5 @@
 [
   {
-    "id": "NSE_106838427",
-    "source": "NSE",
-    "company": "Tata Communications Limited",
-    "scrip": "TATACOMM",
-    "headline": "Other Restructuring",
-    "date": "31-Oct-2026 18:19:36",
-    "url": "https://nsearchives.nseindia.com/corporate/TATACOMM_31102026181925_18544_Kaleyra.pdf",
-    "summary": "Tata Communications has completed the transfer of its 100% stake in Kaleyra, Inc. to Tata Communications (Netherlands) B.V., followed by Kaleyra, Inc.'s merger into its wholly owned subsidiary Kaleyra US Inc., effective October 31, 2026. The intra-group restructuring aims to simplify and consolidate the group's ownership structure, with no change to the Company's ultimate beneficial ownership or economic interest in Kaleyra entities. The transaction is not expected to have any material impact on the Company's consolidated financial position.",
-    "saved_at": "2026-10-31T13:33:38.352571"
-  },
-  {
-    "id": "NSE_106837941",
-    "source": "NSE",
-    "company": "Larsen & Toubro Limited",
-    "scrip": "LT",
-    "headline": "General Updates",
-    "date": "31-Oct-2026 13:00:35",
-    "url": "https://nsearchives.nseindia.com/corporate/AB_31102026130022_SEIntimation_ExtensionofBTAVyoma_31102026.pdf",
-    "summary": "Larsen & Toubro Limited announced an extension of the timeline for completing the Business Transfer Agreement with Vyoma.AI Limited, its wholly owned subsidiary, and the Share Purchase Agreement for the sale of its entire stake in L&T Network Services Private Limited to Vyoma. The completion timeline has been extended, though no revised date was specified in the announcement.",
-    "saved_at": "2026-10-31T13:33:39.377429"
-  },
-  {
-    "id": "NSE_106838572",
-    "source": "NSE",
-    "company": "Aurionpro Solutions Limited",
-    "scrip": "AURIONPRO",
-    "headline": "Amalgamation/Merger",
-    "date": "31-Oct-2026 20:13:09",
-    "url": "https://nsearchives.nseindia.com/corporate/AURIONPRO_31102026201253_ASL_Outcome_of_Board_Meeting_Merger_sd.pdf",
-    "summary": "Aurionpro Solutions Limited has notified the Exchange of a Scheme of Amalgamation involving the merger of three wholly owned subsidiaries into the company. The amalgamation will consolidate these subsidiaries into Aurionpro Solutions Limited.",
-    "saved_at": "2026-10-31T17:56:17.018229"
-  },
-  {
     "id": "NSE_106838739",
     "source": "NSE",
     "company": "JSW Steel Limited",
@@ -1131,5 +1098,71 @@
     "url": "https://nsearchives.nseindia.in/corporate/SHIL_30112026142931_BMOutcome_HHIL_Scheme.pdf",
     "summary": "Hindware Home Innovation Limited announced the outcome of its Board Meeting held on November 30, 2026, regarding a Composite Scheme of Arrangement. The scheme involves the demerger and transfer of undertakings among Hindware Home Innovation Limited (Demerged Company), HHIL Limited (Resulting Company), and Hindware Limited (Transferee Company) under Sections 230\u2013232 of the Companies Act, 2013.",
     "saved_at": "2026-11-30T09:58:55.849992"
+  },
+  {
+    "id": "NSE_106874769",
+    "source": "NSE",
+    "company": "Devyani International Limited",
+    "scrip": "DEVYANI",
+    "headline": "Scheme of Arrangement",
+    "date": "30-Nov-2026 23:00:36",
+    "url": "https://nsearchives.nseindia.in/corporate/DEVYANI_30112026230019_Intimation_DSC.pdf",
+    "summary": "Devyani International Limited has received a 'no objection' Observation Letter from NSE and a 'no adverse observations' letter from BSE for its amended Scheme of Amalgamation with Sapphire Foods India Limited. The scheme remains subject to further statutory, regulatory, and shareholder/creditor approvals, and SEBI has issued compliance conditions including disclosure of ongoing proceedings and CCI approval before the NCLT.",
+    "saved_at": "2026-11-30T23:18:31.874921"
+  },
+  {
+    "id": "NSE_106874710",
+    "source": "NSE",
+    "company": "Sapphire Foods India Limited",
+    "scrip": "SAPPHIRE",
+    "headline": "Scheme of Arrangement",
+    "date": "30-Nov-2026 22:16:09",
+    "url": "https://nsearchives.nseindia.in/corporate/SAPPHIRE_30112026221417_SapphireSEDisclosure30112026.pdf",
+    "summary": "Sapphire Foods India Limited has received a \"no objection\" Observation Letter from NSE and a \"no adverse observations\" letter from BSE for its amended draft scheme of amalgamation with Devyani International Limited. The scheme remains subject to statutory and regulatory approvals, including from shareholders and creditors. SEBI has also issued comments requiring compliance with listing regulations, disclosure of ongoing proceedings and CCI approval, and notification of any pre-effective share transactions between promoter entities.",
+    "saved_at": "2026-11-30T23:18:33.436422"
+  },
+  {
+    "id": "NSE_106874702",
+    "source": "NSE",
+    "company": "Tech Mahindra Limited",
+    "scrip": "TECHM",
+    "headline": "Amalgamation/Merger",
+    "date": "30-Nov-2026 21:56:28",
+    "url": "https://nsearchives.nseindia.in/corporate/Apekshakhemka_30112026215615_Signed_SE_intimation_MergerPPLPDSLF.pdf",
+    "summary": "Tech Mahindra announced that its wholly owned step-down subsidiaries, Perigord Premedia Limited (PPL) and Perigord Data Solutions Limited (PDSL), have approved a plan of merger effective 1 January 2027, subject to regulatory approvals in Ireland. The merger, which involves no cash consideration, will see PPL cease to be a subsidiary, with PDSL issuing 8,587,212 ordinary shares to PAHL at a ratio of 42.936 PDSL shares per PPL share. The consolidation aims to reduce the number of group entities and optimize operational and compliance costs.",
+    "saved_at": "2026-11-30T23:18:35.164863"
+  },
+  {
+    "id": "NSE_106874658",
+    "source": "NSE",
+    "company": "BASF India Limited",
+    "scrip": "BASF",
+    "headline": "Scheme of Arrangement",
+    "date": "30-Nov-2026 20:16:13",
+    "url": "https://nsearchives.nseindia.in/corporate/BASFIL_30112026201556_SEletter301126F.pdf",
+    "summary": "BASF India Limited announced that the National Company Law Tribunal, Mumbai Bench, issued an order dated November 30, 2026, sanctioning the Scheme of Arrangement between BASF India Limited and BASF Agricultural Solutions India Limited and their respective shareholders. The company disclosed this approval to the Exchange.",
+    "saved_at": "2026-11-30T23:18:36.071518"
+  },
+  {
+    "id": "NSE_106874448",
+    "source": "NSE",
+    "company": "Kansai Nerolac Paints Limited",
+    "scrip": "KANSAINER",
+    "headline": "General Updates",
+    "date": "30-Nov-2026 17:58:05",
+    "url": "https://nsearchives.nseindia.in/corporate/KANSAINER_30112026175537_SEintimation-SchemeofAmalgamation_signed_1__1_.pdf",
+    "summary": "Kansai Nerolac Paints Limited announced that the National Company Law Tribunal, Mumbai Bench, has sanctioned the scheme of amalgamation of its wholly-owned subsidiary, Nerofix Private Limited, with the company. The scheme has been made effective from 30th November, 2026.",
+    "saved_at": "2026-11-30T23:18:36.971473"
+  },
+  {
+    "id": "NSE_106874239",
+    "source": "NSE",
+    "company": "Narayana Hrudayalaya Ltd.",
+    "scrip": "NH",
+    "headline": "Demerger",
+    "date": "30-Nov-2026 16:06:43",
+    "url": "https://nsearchives.nseindia.in/corporate/Narayana_30112026160608_SEDemerger_Effective_date_Intimation_Nov_30_2026.pdf",
+    "summary": "Narayana Hrudayalaya Ltd. has announced the effective date of a Scheme of Arrangement involving its wholly-owned subsidiary, NH Integrated Care Private Limited. The demerger scheme covers the company, its shareholders, and creditors.",
+    "saved_at": "2026-11-30T23:18:37.862736"
   }
 ]
