@@ -1,49 +1,5 @@
 [
   {
-    "id": "NSE_106835241",
-    "source": "NSE",
-    "company": "Supreme Infrastructure India Limited",
-    "scrip": "SUPREMEINF",
-    "headline": "Scheme of Arrangement",
-    "date": "29-Oct-2026 19:57:20",
-    "url": "https://nsearchives.nseindia.com/corporate/SUPREMEINF_29102026195710_Scheme_extention_SIIL.pdf",
-    "summary": "The National Company Law Tribunal, Mumbai Bench, has disposed of Supreme Infrastructure India Limited's application regarding its Scheme of Compromise, granting an extension until October 31, 2026 for payment and implementation of remaining obligations. The order also records the escrow mechanism for appropriation and release of funds, and the Company is taking necessary steps to implement the Scheme accordingly.",
-    "saved_at": "2026-10-29T14:40:57.665564"
-  },
-  {
-    "id": "NSE_106834546",
-    "source": "NSE",
-    "company": "Astra Microwave Products Limited",
-    "scrip": "ASTRAMICRO",
-    "headline": "Scheme of Arrangement",
-    "date": "29-Oct-2026 16:43:21",
-    "url": "https://nsearchives.nseindia.com/corporate/ASTRAMICRO_29102026164303_NOCLetter.pdf",
-    "summary": "Astra Microwave Products Limited has received a \"no adverse observations\" letter from BSE and a \"no objection\" letter from NSE, both dated 29 October 2026, regarding its Scheme of Arrangement for the demerger of its space, meteorology, and hydrology business into Astra Space Technologies Private Limited. The observation letters are available on the company's website, and the Scheme remains subject to applicable regulatory and other approvals.",
-    "saved_at": "2026-10-29T14:40:59.093397"
-  },
-  {
-    "id": "NSE_106836409",
-    "source": "NSE",
-    "company": "SJVN Limited",
-    "scrip": "SJVN",
-    "headline": "Amalgamation/Merger",
-    "date": "30-Oct-2026 15:21:06",
-    "url": "https://nsearchives.nseindia.com/corporate/SJVN_30102026152058_stock_exchange_intimation_-_merger.pdf",
-    "summary": "SJVN Limited's Board has approved initiating the merger of its wholly owned subsidiary, SJVN Thermal Private Limited (which operates the 1320 MW Buxar Thermal Power Plant in Bihar), into SJVN Limited, subject to Government of India approval. The merger is intended to eliminate duplication of administrative and operational functions since STPL's separate existence offers no significant incremental benefit as a 100% subsidiary.",
-    "saved_at": "2026-10-30T11:33:02.942725"
-  },
-  {
-    "id": "NSE_106837190",
-    "source": "NSE",
-    "company": "HEG Advanced Materials Limited",
-    "scrip": "HEGAM",
-    "headline": "Updates",
-    "date": "30-Oct-2026 18:47:23",
-    "url": "https://nsearchives.nseindia.com/corporate/HEGAM_30102026184640_StEX_HEGFinancials.pdf",
-    "summary": "HEG Advanced Materials Limited informed the Exchange that HEG Graphite Limited (renamed HEG Limited), the Resulting Company under the Composite Scheme of Arrangement, has communicated its unaudited financial results for the quarter and half year ended September 30, 2026.",
-    "saved_at": "2026-10-30T17:10:19.512597"
-  },
-  {
     "id": "NSE_106838427",
     "source": "NSE",
     "company": "Tata Communications Limited",
@@ -1164,5 +1120,16 @@
     "url": "https://nsearchives.nseindia.in/corporate/SMARTWORKS_28112026151009_Intimation_NewsPublication.pdf",
     "summary": "Smartworks Coworking Spaces Limited has notified the Exchange under SEBI Regulation 30 regarding a newspaper publication of a notice of hearing before the Hon'ble NCLT. The announcement serves as an intimation of the published legal notice in accordance with Schedule III requirements.",
     "saved_at": "2026-11-28T13:23:06.369938"
+  },
+  {
+    "id": "NSE_106874125",
+    "source": "NSE",
+    "company": "Hindware Home Innovation Limited",
+    "scrip": "HINDWAREAP",
+    "headline": "Outcome of Board Meeting",
+    "date": "30-Nov-2026 14:31:01",
+    "url": "https://nsearchives.nseindia.in/corporate/SHIL_30112026142931_BMOutcome_HHIL_Scheme.pdf",
+    "summary": "Hindware Home Innovation Limited announced the outcome of its Board Meeting held on November 30, 2026, regarding a Composite Scheme of Arrangement. The scheme involves the demerger and transfer of undertakings among Hindware Home Innovation Limited (Demerged Company), HHIL Limited (Resulting Company), and Hindware Limited (Transferee Company) under Sections 230\u2013232 of the Companies Act, 2013.",
+    "saved_at": "2026-11-30T09:58:55.849992"
   }
 ]
