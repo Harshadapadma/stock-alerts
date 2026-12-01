@@ -1,27 +1,5 @@
 [
   {
-    "id": "NSE_106838739",
-    "source": "NSE",
-    "company": "JSW Steel Limited",
-    "scrip": "JSWSTEEL",
-    "headline": "Amalgamation/Merger",
-    "date": "01-Nov-2026 02:05:35",
-    "url": "https://nsearchives.nseindia.com/corporate/Supriya_01112026020456_SE_Intimation_PSL_Scheme.pdf",
-    "summary": "JSW Steel Limited announced that its Scheme of Amalgamation with Piombino Steel Limited became effective on October 31, 2026, following the filing of the NCLT Mumbai Bench's final order with the Registrar of Companies. The scheme is effective retrospectively from the appointed date of January 1, 2026, and Piombino Steel now stands amalgamated into JSW Steel. Consequently, Piombino's authorised share capital has been consolidated into JSW Steel's, with Clause V of the company's MOA substituted to reflect an authorised share capital of Rs. 27,980 crore.",
-    "saved_at": "2026-11-01T00:15:00.786515"
-  },
-  {
-    "id": "NSE_106838755",
-    "source": "NSE",
-    "company": "Usha Martin Limited",
-    "scrip": "USHAMART",
-    "headline": "General Updates",
-    "date": "01-Nov-2026 10:40:07",
-    "url": "https://nsearchives.nseindia.com/corporate/USHAMART_01112026103921_SEDisclosure01112026.pdf",
-    "summary": "Usha Martin Limited announced that, under a Business Transfer Agreement dated 25 September 2026 with U M Cables Limited and R R Kabel Limited, the business undertaking of U M Cables Limited has been transferred to R R Kabel Limited on a going concern basis via slump sale, effective from the closing hours of 31 October 2026. The company confirmed that the required disclosure under Regulation 30 of the Listing Regulations was already made to the Stock Exchanges on 24 September 2026, and this update is also available on the company's website.",
-    "saved_at": "2026-11-01T06:24:46.990293"
-  },
-  {
     "id": "NSE_106838815",
     "source": "NSE",
     "company": "Affle 3i Limited",
@@ -1164,5 +1142,93 @@
     "url": "https://nsearchives.nseindia.in/corporate/Narayana_30112026160608_SEDemerger_Effective_date_Intimation_Nov_30_2026.pdf",
     "summary": "Narayana Hrudayalaya Ltd. has announced the effective date of a Scheme of Arrangement involving its wholly-owned subsidiary, NH Integrated Care Private Limited. The demerger scheme covers the company, its shareholders, and creditors.",
     "saved_at": "2026-11-30T23:18:37.862736"
+  },
+  {
+    "id": "NSE_106875577",
+    "source": "NSE",
+    "company": "Arihant Capital Markets Limited",
+    "scrip": "ARIHANTCAP",
+    "headline": "Scheme of Arrangement",
+    "date": "01-Dec-2026 16:19:47",
+    "url": "https://nsearchives.nseindia.in/corporate/ARIHANTCAP_01122026161931_CSANCLTOrderACMLScheme.pdf",
+    "summary": "The NCLT Indore Bench has directed Arihant Capital Markets Limited (ACML) to convene meetings of its equity shareholders, secured creditors, and unsecured creditors on 29 January 2027 to approve the proposed Scheme of Arrangement, while similar meetings for AFSL's secured and unsecured creditors were also ordered. The tribunal dispensed with the requirement to hold meetings of equity shareholders and creditors for AFSL, AEFSL, AIBSL, and AMMWML. The Scheme remains subject to applicable regulatory and other approvals.",
+    "saved_at": "2026-12-01T11:57:35.752125"
+  },
+  {
+    "id": "NSE_106875564",
+    "source": "NSE",
+    "company": "Raymond Limited",
+    "scrip": "RAYMOND",
+    "headline": "Scheme of Arrangement",
+    "date": "01-Dec-2026 16:14:21",
+    "url": "https://nsearchives.nseindia.in/corporate/RAYMOND_01122026160855_RLSEintimationeffdatesigned.pdf",
+    "summary": "Raymond Limited has filed the certified copy of the Order for its Scheme of Arrangement with the Registrar of Companies, Pune and Mumbai, via e-form INC-28 on December 1, 2026. Consequently, the Scheme has become effective from December 1, 2026.",
+    "saved_at": "2026-12-01T11:57:36.604530"
+  },
+  {
+    "id": "NSE_106875512",
+    "source": "NSE",
+    "company": "IRM Energy Limited",
+    "scrip": "IRMENERGY",
+    "headline": "General Updates",
+    "date": "01-Dec-2026 15:46:57",
+    "url": "https://nsearchives.nseindia.in/corporate/IRMENERGY_01122026154647_DisclosureoforderofNCLT.pdf",
+    "summary": "IRM Energy Limited announced that the National Company Law Tribunal (NCLT), Ahmedabad Bench, has sanctioned the Scheme of Amalgamation of Enertech Distribution Management Private Limited with IRM Energy Limited, effective from the appointed date. The company has enclosed a copy of the order from the Tribunal's website, though the certified copy is still awaited. IRM Energy will continue to update stakeholders on further developments regarding the scheme.",
+    "saved_at": "2026-12-01T11:57:37.730257"
+  },
+  {
+    "id": "NSE_106875366",
+    "source": "NSE",
+    "company": "Network18 Media & Investments Limited",
+    "scrip": "NETWORK18",
+    "headline": "Amalgamation/Merger",
+    "date": "01-Dec-2026 13:12:07",
+    "url": "https://nsearchives.nseindia.in/corporate/Shambhu_01122026130810_NW18_Scheme.pdf",
+    "summary": "Network18 Media & Investments Limited announced an update regarding the Scheme of Amalgamation of its wholly-owned subsidiary, News18 Marathi Private Limited, with the Company. The disclosure was made under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "saved_at": "2026-12-01T11:57:38.671577"
+  },
+  {
+    "id": "NSE_106875320",
+    "source": "NSE",
+    "company": "The Ramco Cements Limited",
+    "scrip": "RAMCOCEM",
+    "headline": "Amalgamation/Merger",
+    "date": "01-Dec-2026 12:43:30",
+    "url": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_01122026124255_secom.pdf",
+    "summary": "The Ramco Cements Limited announced that the National Company Law Tribunal, Chennai Bench, has pronounced its order regarding the Scheme of Amalgamation of Ramco Windfarms Limited with The Ramco Cements Limited. The company disclosed this development to the Exchange.",
+    "saved_at": "2026-12-01T11:57:39.681582"
+  },
+  {
+    "id": "NSE_106875240",
+    "source": "NSE",
+    "company": "Dabur India Limited",
+    "scrip": "DABUR",
+    "headline": "Acquisition",
+    "date": "01-Dec-2026 12:24:11",
+    "url": "https://nsearchives.nseindia.in/corporate/DABURA_01122026122402_Bangladesh.pdf",
+    "summary": "Dabur India Limited has completed the amalgamation of Sesa Care Private Limited, as a result of which Sesa Care Bangladesh Private Limited has become a wholly-owned subsidiary of Dabur India Limited.",
+    "saved_at": "2026-12-01T11:57:40.652688"
+  },
+  {
+    "id": "NSE_106875222",
+    "source": "NSE",
+    "company": "Aequs Limited",
+    "scrip": "AEQUS",
+    "headline": "Amalgamation/Merger",
+    "date": "01-Dec-2026 12:05:29",
+    "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_01122026120452_Intimation_Filing_of_Order_with_ROC.pdf",
+    "summary": "Aequs Limited has filed the sanction order for the Scheme of Amalgamation between itself (the Transferee Company) and three transferor companies\u2014AeroStructures Manufacturing India Private Limited, Aequs Engineered Plastics Private Limited, and Aequs Force Consumer Products Private Limited\u2014with the Registrar of Companies, Bengaluru. The scheme was approved under Section 233 of the Companies Act, 2013, covering the respective members and creditors of the companies involved.",
+    "saved_at": "2026-12-01T11:57:41.709855"
+  },
+  {
+    "id": "NSE_106875036",
+    "source": "NSE",
+    "company": "Dabur India Limited",
+    "scrip": "DABUR",
+    "headline": "Amalgamation/Merger",
+    "date": "01-Dec-2026 09:48:53",
+    "url": "https://nsearchives.nseindia.in/corporate/DABURA_01122026094837_Scan.pdf",
+    "summary": "Dabur India Limited announced that its scheme of amalgamation with Sesa Care Private Limited has become effective from December 1, 2026, following the filing of NCLT orders with the Registrar of Companies, with an appointed date of April 1, 2026. The transferor company stands dissolved without winding up, and the Board has fixed December 18, 2026 as the record date for allotting Dabur shares to Sesa Care shareholders per the scheme's exchange ratios. Additionally, Sesa Care Bangladesh Private Limited has become a subsidiary of Dabur, and the company's authorized share capital has been consolidated to INR 2,207 crore.",
+    "saved_at": "2026-12-01T11:57:43.204183"
   }
 ]
