@@ -1,16 +1,5 @@
 [
   {
-    "id": "NSE_106838815",
-    "source": "NSE",
-    "company": "Affle 3i Limited",
-    "scrip": "AFFLE",
-    "headline": "General Updates",
-    "date": "01-Nov-2026 17:49:30",
-    "url": "https://nsearchives.nseindia.com/corporate/AFFLE_01112026174902_Acquisition_announcement1.pdf",
-    "summary": "Affle 3i Limited announced that its wholly owned step-down subsidiary, Affle 3iL Ltd., has entered into a definitive merger agreement to acquire Perion Network Ltd., an Israeli company. The announcement was made as a general update to the Exchange.",
-    "saved_at": "2026-11-01T13:42:47.928208"
-  },
-  {
     "id": "NSE_106840382",
     "source": "NSE",
     "company": "ITC Limited",
@@ -1230,5 +1219,115 @@
     "url": "https://nsearchives.nseindia.in/corporate/DABURA_01122026094837_Scan.pdf",
     "summary": "Dabur India Limited announced that its scheme of amalgamation with Sesa Care Private Limited has become effective from December 1, 2026, following the filing of NCLT orders with the Registrar of Companies, with an appointed date of April 1, 2026. The transferor company stands dissolved without winding up, and the Board has fixed December 18, 2026 as the record date for allotting Dabur shares to Sesa Care shareholders per the scheme's exchange ratios. Additionally, Sesa Care Bangladesh Private Limited has become a subsidiary of Dabur, and the company's authorized share capital has been consolidated to INR 2,207 crore.",
     "saved_at": "2026-12-01T11:57:43.204183"
+  },
+  {
+    "id": "NSE_106876055",
+    "source": "NSE",
+    "company": "Sapphire Foods India Limited",
+    "scrip": "SAPPHIRE",
+    "headline": "General Updates",
+    "date": "01-Dec-2026 22:10:09",
+    "url": "https://nsearchives.nseindia.in/corporate/SAPPHIRE_01122026220935_NSE.pdf",
+    "summary": "Sapphire Foods India Limited has notified the Exchange of the filing of a Joint First Motion Application regarding its proposed Scheme of Arrangement with Devyani International Limited. The filing marks a procedural step in the merger process between the two companies.",
+    "saved_at": "2026-12-02T10:41:21.809928"
+  },
+  {
+    "id": "NSE_106876011",
+    "source": "NSE",
+    "company": "Krishna Institute of Medical Sciences Limited",
+    "scrip": "KIMS",
+    "headline": "Amalgamation/Merger",
+    "date": "01-Dec-2026 20:44:36",
+    "url": "https://nsearchives.nseindia.in/corporate/KIMS_01122026204420_Disclosure_on_Associate_Merger_with_Subsidiary__1_.pdf",
+    "summary": "KIMS's Board approved a scheme to amalgamate Kondapur Healthcare Limited (KHL), an associate company, into KIMS Hospital Enterprises Private Limited (KHEPL), its material subsidiary, with KHEPL as the transferee company. The merger, subject to NCLT and regulatory approvals, will issue 1 KHEPL share for every 21.67 KHL shares and reduce KIMS's stake in KHEPL from 91.12% to 74.57%. The consolidation is intended to improve efficiency, accelerate growth, and enhance profitability and scale of operations.",
+    "saved_at": "2026-12-02T10:41:23.180512"
+  },
+  {
+    "id": "NSE_106875989",
+    "source": "NSE",
+    "company": "Devyani International Limited",
+    "scrip": "DEVYANI",
+    "headline": "General Updates",
+    "date": "01-Dec-2026 20:16:23",
+    "url": "https://nsearchives.nseindia.in/corporate/DEVYANI_01122026201524_SEIntimation_FMP_SD.pdf",
+    "summary": "Devyani International Limited has notified the Exchange that a Joint First Motion Application has been filed regarding the proposed Scheme of Arrangement between Sapphire Foods India Limited and Devyani International Limited.",
+    "saved_at": "2026-12-02T10:41:24.052625"
+  },
+  {
+    "id": "NSE_106875882",
+    "source": "NSE",
+    "company": "Sejal Glass Limited",
+    "scrip": "SEJALLTD",
+    "headline": "General Updates",
+    "date": "01-Dec-2026 18:48:00",
+    "url": "https://nsearchives.nseindia.in/corporate/SEJALLTD_01122026184634_SE_Intimation_signed.pdf",
+    "summary": "Sejal Glass Limited announced that its Business Transfer Agreement (BTA) transaction could not be completed by the original Long Stop Date due to the sudden demise of Mr. Chandrakant V. Gogri, a member of the Promoter Group. The parties have mutually agreed to extend the Long Stop Date from November 30, 2026 to December 10, 2026 to allow completion of remaining conditions precedent and closing formalities. The company reaffirmed its commitment to completing the transaction and will make further disclosures as material developments occur.",
+    "saved_at": "2026-12-02T10:41:25.257012"
+  },
+  {
+    "id": "NSE_106875837",
+    "source": "NSE",
+    "company": "Foseco India Limited",
+    "scrip": "FOSECOIND",
+    "headline": "General Updates",
+    "date": "01-Dec-2026 18:20:31",
+    "url": "https://nsearchives.nseindia.in/corporate/FOSECOIND_01122026182010_Reg30_30A_LODR_Disclosure.pdf",
+    "summary": "RHI Magnesita N.V. and its subsidiary have agreed a recommended cash and share offer for Vesuvius plc, the ultimate holding company of Foseco India Limited, under the UK Takeover Code. Vesuvius has entered into a co-operation agreement with the bidders regarding this potential transaction. Consequently, the bidders and RHI Magnesita GmbH have announced a mandatory open offer to acquire certain equity shares of Foseco India Limited from its public shareholders under SEBI (SAST) Regulations.",
+    "saved_at": "2026-12-02T10:41:26.554934"
+  },
+  {
+    "id": "NSE_106875782",
+    "source": "NSE",
+    "company": "Tata Steel Limited",
+    "scrip": "TATASTEEL",
+    "headline": "General Updates",
+    "date": "01-Dec-2026 18:00:37",
+    "url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_01122026175930_OUTCOME_OF_BM_SIGNED.pdf",
+    "summary": "Tata Steel's Board has terminated both the Share Purchase Agreement to sell its 100% stake in Tata Steel Colors Private Limited to APL Apollo for \u20b916,300 crore and the Business Transfer Agreement to sell its Tubes Business to APL Apollo for up to \u20b911,700 crore, effective December 1, 2026. The decision follows stakeholder feedback on the proposed transactions, and termination notices have been jointly delivered to APL Apollo and TSCL. Consequently, neither the proposed sale of TSCL nor the transfer of the Tubes Business will be consummated.",
+    "saved_at": "2026-12-02T10:41:27.699843"
+  },
+  {
+    "id": "NSE_106875706",
+    "source": "NSE",
+    "company": "Sagar Cements Limited",
+    "scrip": "SAGCEM",
+    "headline": "Amalgamation/Merger",
+    "date": "01-Dec-2026 17:39:21",
+    "url": "https://nsearchives.nseindia.in/corporate/SAGCEM_01122026173913_SclIntimationofNCLTorder30112026.pdf",
+    "summary": "The NCLT Hyderabad II Bench has directed Sagar Cements Limited to convene meetings of equity shareholders and unsecured creditors of both itself and Andhra Cements Limited regarding the proposed amalgamation of Andhra Cements into Sagar Cements. The tribunal also dispensed with the requirement to convene meetings of secured creditors for the scheme.",
+    "saved_at": "2026-12-02T10:41:28.551885"
+  },
+  {
+    "id": "NSE_106875678",
+    "source": "NSE",
+    "company": "AYM Syntex Limited",
+    "scrip": "AYMSYNTEX",
+    "headline": "Amalgamation/Merger",
+    "date": "01-Dec-2026 17:28:29",
+    "url": "https://nsearchives.nseindia.in/corporate/AYMSYNTEX_01122026172811_IntimationonreceiptofNCLTOrderfinal.pdf",
+    "summary": "The National Company Law Tribunal (Mumbai Bench) has approved the scheme of amalgamation of Mandawewala Enterprises Limited (Transferor Company) with AYM Syntex Limited (Transferee Company). AYM Syntex received the certified copy of the order on December 1, 2026, and made the requisite regulatory disclosure under SEBI LODR Regulations. The amalgamation is expected to simplify the shareholding structure by having the Transferor Company's shareholders (promoters) directly hold shares in AYM Syntex, reducing shareholding tiers and demonstrating direct promoter commitment.",
+    "saved_at": "2026-12-02T10:41:29.638414"
+  },
+  {
+    "id": "NSE_106875677",
+    "source": "NSE",
+    "company": "Andhra Cements Limited",
+    "scrip": "ACL",
+    "headline": "Updates",
+    "date": "01-Dec-2026 17:27:29",
+    "url": "https://nsearchives.nseindia.in/corporate/ANDHRACEMENT_01122026172719_StockExgintimation01122026.pdf",
+    "summary": "The Hyderabad II Bench of the National Company Law Tribunal, via its order dated 30 November 2026, has directed Andhra Cements Limited to convene meetings of its equity shareholders and unsecured creditors regarding the proposed Scheme of Amalgamation with Sagar Cements Limited. The Tribunal also dispensed with the requirement to convene meetings of the secured creditors in connection with the scheme. A copy of the NCLT order is enclosed for information and records.",
+    "saved_at": "2026-12-02T10:41:30.658966"
+  },
+  {
+    "id": "NSESME_106875985",
+    "source": "NSE-SME",
+    "company": "Metalic Technoforge Limited",
+    "scrip": "METALIC",
+    "headline": "Outcome of Board Meeting",
+    "date": "01-Dec-2026 20:06:14",
+    "url": "https://nsearchives.nseindia.in/corporate/METALIC2026_01122026200532_12_Metalic_Regulation_30__update.pdf",
+    "summary": "Metalic Technoforge Limited announced the outcome of its Board Meeting, continuing from its earlier intimation dated 25 September 2026 regarding the proposed expansion of manufacturing operations at Pune.",
+    "saved_at": "2026-12-02T10:41:31.411238"
   }
 ]
