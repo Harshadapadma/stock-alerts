@@ -1,16 +1,5 @@
 [
   {
-    "id": "NSESME_106851723",
-    "source": "NSE-SME",
-    "company": "Yasons Chemex Care Limited",
-    "scrip": "YCCL",
-    "headline": "Agreements",
-    "date": "06-Nov-2026 21:09:36",
-    "url": "https://nsearchives.nseindia.com/corporate/YASONS_06112026210913_Reg_30_Disclosure_BTA.pdf",
-    "summary": "Yasons Chemex Care Limited announced that its 99%-owned subsidiary, Rishit Polysurf LLP, has executed a Business Transfer Agreement with Vasudha Specialities Emulsifiers Limited for the slump sale of its Chemical Manufacturing Business as a going concern. The transaction is valued at a lump-sum cash consideration of INR 29.61 crore, with no related-party involvement. The disclosure was made under SEBI LODR Regulation 30, and the company noted that corporate governance provisions are not applicable to it as an SME-listed entity.",
-    "saved_at": "2026-11-07T16:31:25.905053"
-  },
-  {
     "id": "NSE_106854301",
     "source": "NSE",
     "company": "Bondada Engineering Limited",
@@ -1120,5 +1109,27 @@
     "url": "https://nsearchives.nseindia.in/corporate/CHEMPLASTS_07122026160645_OutcomeofCSLStockexchangeBTA07122026SD.pdf",
     "summary": "Chemplast Sanmar Limited's Board has approved the sale of its Commodity business to Sanmar Group International Limited (a promoter group entity) for a cash consideration of INR 800 crore, with the transaction expected to close in Q4 of FY2026-27 subject to shareholder approval. The Commodity business contributed approximately INR 2,993 crore in turnover during FY2026, representing 71% of the Company's consolidated turnover. As a related party transaction conducted at arm's length, the sale falls under Section 180(1)(a) of the Companies Act and Regulation 37A of SEBI LODR, requiring shareholder approval via postal ballot.",
     "saved_at": "2026-12-07T11:58:28.178406"
+  },
+  {
+    "id": "NSE_106880639",
+    "source": "NSE",
+    "company": "Thomas Cook  (India)  Limited",
+    "scrip": "THOMASCOOK",
+    "headline": "General Updates",
+    "date": "07-Dec-2026 19:29:36",
+    "url": "https://nsearchives.nseindia.in/corporate/THOMASCOOK_07122026192603_Stock_Exchange_Intimation-_Notice_of_Meeting_of_Unsecured_Creditors.pdf",
+    "summary": "Thomas Cook (India) Limited has submitted a Corrigendum and an updated notice to its Unsecured Creditors regarding meetings of Equity Shareholders and Unsecured Creditors, in compliance with SEBI Listing Regulations. The Unsecured Creditors' meeting is scheduled for December 21, 2026, at 3:30 PM IST via video conferencing/other audio-visual means. The documents are available on the company's website.",
+    "saved_at": "2026-12-08T01:49:34.104399"
+  },
+  {
+    "id": "NSE_106880623",
+    "source": "NSE",
+    "company": "Thomas Cook  (India)  Limited",
+    "scrip": "THOMASCOOK",
+    "headline": "General Updates",
+    "date": "07-Dec-2026 19:21:44",
+    "url": "https://nsearchives.nseindia.in/corporate/THOMASCOOK_07122026192046_Stock_Exchange_Intimation-_Notice_of_Meeting_of_Equity_Shareholders.pdf",
+    "summary": "Thomas Cook (India) Limited has submitted a corrigendum to the notices convening meetings of its Equity Shareholders and Unsecured Creditors, along with an updated notice for the Equity Shareholders' Meeting scheduled for December 21, 2026, to be held via video conferencing/other audio-visual means. The documents are available on the company's website. This disclosure complies with Regulation 30 of the SEBI Listing Regulations.",
+    "saved_at": "2026-12-08T01:49:35.007092"
   }
 ]
