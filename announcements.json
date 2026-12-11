@@ -1,16 +1,5 @@
 [
   {
-    "id": "NSE_106854301",
-    "source": "NSE",
-    "company": "Bondada Engineering Limited",
-    "scrip": "BONDADA",
-    "headline": "Other Restructuring",
-    "date": "10-Nov-2026 17:13:07",
-    "url": "https://nsearchives.nseindia.com/corporate/BONDADA_10112026171253_Disclosure__Incorporation_of_LLC.pdf",
-    "summary": "Bondada Engineering Limited has incorporated Bondada International FZ-LLC in the Ras Al Khaimah Economic Zone (UAE) as a wholly owned subsidiary, subscribing to 20 equity shares of AED 1,000 each (AED 20,000 total). The entity will serve as an overseas holding structure for the Group's international operations, supporting expansion across renewable energy, BESS, telecom, and power infrastructure. This initiative is aimed at strengthening the Group's global presence and pursuing new markets and partnerships beyond India.",
-    "saved_at": "2026-11-10T17:46:12.139469"
-  },
-  {
     "id": "NSE_106857199",
     "source": "NSE",
     "company": "VISA Chrome Limited",
@@ -1307,5 +1296,27 @@
     "url": "https://nsearchives.nseindia.in/corporate/BHAGYANGR_10122026095518_SEletterTradingApproval.pdf",
     "summary": "Bhagyanagar India Limited announced that BSE and NSE have granted listing and trading approval for 3,34,96,434 equity shares of Tieramet Limited issued under a Composite Scheme of Arrangement. These shares will be listed and admitted to trading on both exchanges effective December 11, 2026.",
     "saved_at": "2026-12-10T11:28:59.018058"
+  },
+  {
+    "id": "NSE_106884349",
+    "source": "NSE",
+    "company": "DiGiSPICE Technologies Limited",
+    "scrip": "DIGISPICE",
+    "headline": "Scheme of Arrangement",
+    "date": "11-Dec-2026 09:10:08",
+    "url": "https://nsearchives.nseindia.in/corporate/DIGISPICE_11122026090556_STX_Intimationoforderofreservation.pdf",
+    "summary": "DiGiSPICE Technologies Limited announced that the Hon'ble NCLT has reserved its order regarding the proposed Scheme of Arrangement for formal pronouncement on December 10, 2026. The company will notify the Stock Exchanges and update its website once it receives a copy of the NCLT order.",
+    "saved_at": "2026-12-11T04:41:03.099181"
+  },
+  {
+    "id": "NSE_106883936",
+    "source": "NSE",
+    "company": "Sejal Glass Limited",
+    "scrip": "SEJALLTD",
+    "headline": "General Updates",
+    "date": "10-Dec-2026 18:06:01",
+    "url": "https://nsearchives.nseindia.in/corporate/SEJALLTD_10122026180539_Letter_to_SE_Signed.pdf",
+    "summary": "Sejal Glass Limited announced that the long stop date for an unspecified transaction has been mutually extended by the parties to December 31, 2026. The company reaffirmed its commitment to completing the transaction and will disclose material developments to the stock exchanges as required under SEBI regulations.",
+    "saved_at": "2026-12-11T04:41:03.719791"
   }
 ]
