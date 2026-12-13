@@ -1,71 +1,5 @@
 [
   {
-    "id": "NSE_106858514",
-    "source": "NSE",
-    "company": "Precot Limited",
-    "scrip": "PRECOT",
-    "headline": "Demerger",
-    "date": "13-Nov-2026 13:32:28",
-    "url": "https://nsearchives.nseindia.com/corporate/PRECOT_13112026133206_Demerger.pdf",
-    "summary": "Precot Limited's Board has granted in-principle approval for a demerger of its identified non-core assets\u2014including its investment in Suprem Associates, a partnership firm holding immovable property\u2014into a separate resulting company under Sections 230\u2013232 of the Companies Act, 2013. The demerger, which will not involve any listing of the resulting entity, is intended to separate non-core assets from the company's core operations, allowing management and capital to focus on expansion and growth while improving transparency and enabling independent value discovery. The proposal remains subject to approvals from the Board, shareholders, creditors, NCLT, stock exchanges, and other regulatory authorities, with non-promoter shareholders to receive appropriate compensation for shares allotted in the resulting entity at a value determined by an independent valuer.",
-    "saved_at": "2026-11-13T08:44:56.692121"
-  },
-  {
-    "id": "NSE_106860021",
-    "source": "NSE",
-    "company": "Kothari Petrochemicals Limited",
-    "scrip": "KOTHARIPET",
-    "headline": "Amalgamation/Merger",
-    "date": "13-Nov-2026 21:59:30",
-    "url": "https://nsearchives.nseindia.com/corporate/KOTHARIPET_13112026215747_ProceedingsofUnsecuredCreditorsMeeting.pdf",
-    "summary": "Kothari Petrochemicals Limited has notified the Exchange regarding the proceedings of the NCLT-convened meeting of its unsecured creditors, held on November 13, 2026. The meeting relates to the company's proposed amalgamation/merger.",
-    "saved_at": "2026-11-13T16:47:42.415305"
-  },
-  {
-    "id": "NSE_106860006",
-    "source": "NSE",
-    "company": "Kothari Petrochemicals Limited",
-    "scrip": "KOTHARIPET",
-    "headline": "Shareholders meeting",
-    "date": "13-Nov-2026 21:55:52",
-    "url": "https://nsearchives.nseindia.com/corporate/KOTHARIPET_13112026215407_ProceedingsofEquityshareholdersMeeting.pdf",
-    "summary": "Kothari Petrochemicals Limited informed the Exchange about the proceedings of its NCLT-convened meeting of Equity Shareholders, held on November 13, 2026. The announcement concerns the outcome of this shareholder meeting convened under NCLT direction.",
-    "saved_at": "2026-11-13T16:47:43.538568"
-  },
-  {
-    "id": "NSE_106859990",
-    "source": "NSE",
-    "company": "Kothari Sugars And Chemicals Limited",
-    "scrip": "KOTARISUG",
-    "headline": "Amalgamation/Merger",
-    "date": "13-Nov-2026 21:45:32",
-    "url": "https://nsearchives.nseindia.com/corporate/KOTARISUG_13112026214400_ProceedingsofUnsecuredcreditorsmeeting.pdf",
-    "summary": "Kothari Sugars And Chemicals Limited informed the Exchange about the proceedings of the NCLT-convened meeting of its unsecured creditors, held on November 13, 2026. The meeting relates to the company's amalgamation/merger process.",
-    "saved_at": "2026-11-13T16:47:44.360144"
-  },
-  {
-    "id": "NSE_106859955",
-    "source": "NSE",
-    "company": "Kothari Sugars And Chemicals Limited",
-    "scrip": "KOTARISUG",
-    "headline": "Shareholders meeting",
-    "date": "13-Nov-2026 21:34:29",
-    "url": "https://nsearchives.nseindia.com/corporate/KOTARISUG_13112026213322_ProceedingsofEquityShareholdersMeeting.pdf",
-    "summary": "Kothari Sugars And Chemicals Limited has notified the Exchange of the proceedings from its NCLT-convened meeting of equity shareholders, held on November 13, 2026. The announcement confirms the meeting took place as scheduled under National Company Law Tribunal direction.",
-    "saved_at": "2026-11-13T16:47:45.492258"
-  },
-  {
-    "id": "NSE_106859665",
-    "source": "NSE",
-    "company": "Belrise Industries Limited",
-    "scrip": "BELRISE",
-    "headline": "Scheme of Arrangement",
-    "date": "13-Nov-2026 19:32:12",
-    "url": "https://nsearchives.nseindia.com/corporate/BELRISE_13112026193157_BELRISE_Approval_of_scheme_of_Amalgamation_13112026.pdf",
-    "summary": "Belrise Industries Limited's Board approved a scheme to amalgamate its wholly owned subsidiary, H-One India Private Limited, into itself, while rescinding the previously approved scheme from November 11, 2025. The merger is intended to leverage synergies between the two entities, which operate in similar automotive component manufacturing businesses.",
-    "saved_at": "2026-11-13T16:47:47.025644"
-  },
-  {
     "id": "NSE_106860178",
     "source": "NSE",
     "company": "Kothari Sugars And Chemicals Limited",
@@ -1373,5 +1307,16 @@
     "url": "https://nsearchives.nseindia.in/corporate/PFOCUS_12122026222430_outcome_of_board_meeting_on_December_12_2026.pdf",
     "summary": "Prime Focus Limited's Board approved a 3:1 bonus issue of fully paid-up equity shares and an increase in authorised share capital from Rs. 100 crore to Rs. 500 crore, both subject to shareholder approval. The Board also authorised the Company Secretary to seek in-principle listing approval from BSE and NSE within five working days, and approved material related party transactions for platform license arrangements between DNEG Limited and Brahma AI Services UK Limited and Brahma AI ME Ltd.",
     "saved_at": "2026-12-13T03:14:09.830115"
+  },
+  {
+    "id": "NSE_106885796",
+    "source": "NSE",
+    "company": "Asian Energy Services Limited",
+    "scrip": "ASIANENE",
+    "headline": "Scheme of Arrangement",
+    "date": "13-Dec-2026 18:25:43",
+    "url": "https://nsearchives.nseindia.in/corporate/ASIANENE_13122026182325_SEIntimationpostreceiptofMOPNGapproval_signed.pdf",
+    "summary": "Asian Energy Services Limited announced it has received approval and no-objection from the Ministry of Petroleum and Natural Gas (Exploration Division) regarding its Scheme of Merger by Absorption of Oilmax Energy Private Limited into AESL. The Scheme involves the transferor company, Oilmax Energy, merging with the transferee company, Asian Energy Services Limited, and their respective shareholders.",
+    "saved_at": "2026-12-13T18:01:31.687041"
   }
 ]
