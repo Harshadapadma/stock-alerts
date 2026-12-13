@@ -1,38 +1,5 @@
 [
   {
-    "id": "NSE_106857199",
-    "source": "NSE",
-    "company": "VISA Chrome Limited",
-    "scrip": "VISACHROME",
-    "headline": "Scheme of Arrangement",
-    "date": "12-Nov-2026 18:10:01",
-    "url": "https://nsearchives.nseindia.com/corporate/VISASTEEL_12112026180944_Outcome.pdf",
-    "summary": "VISA Chrome Limited's board has granted in-principle approval to a Scheme of Arrangement to transfer its Raigarh Project undertaking to wholly-owned subsidiary Kalinganagar Chrome Private Limited (to be renamed VISA Steel Raigarh Private Limited) on a going concern basis. The scheme remains subject to Board approval of the draft scheme and related documents, plus shareholder, creditor, stock exchange, and NCLT approvals. The company also reported its unaudited standalone and consolidated financial results for the quarter and half year ended 30 September 2025, accompanied by the statutory auditor's Limited Review Report.",
-    "saved_at": "2026-11-12T13:00:13.511821"
-  },
-  {
-    "id": "NSE_106856968",
-    "source": "NSE",
-    "company": "Elgi Rubber Company Limited",
-    "scrip": "ELGIRUBCO",
-    "headline": "Other Restructuring",
-    "date": "12-Nov-2026 17:14:50",
-    "url": "https://nsearchives.nseindia.com/corporate/ELGIRUBCO_12112026171425_BM_OUTCOME_12112026.pdf",
-    "summary": "Elgi Rubber Company Limited's Board approved the reversal of interest receivable amounting to Rs. 17.03 million from its overseas wholly-owned subsidiaries (Elgi Rubber Company LLC, USA and Borrachas e Equipamentos Elgi Ltda, Brasil) for the quarter ended September 30, 2026, aimed at reducing interest burden and improving their financial position. The Board also approved the unaudited standalone and consolidated financial results for the quarter and half year ended September 30, 2026, on which the Statutory Auditors expressed an unmodified opinion.",
-    "saved_at": "2026-11-12T13:00:15.721635"
-  },
-  {
-    "id": "NSE_106856658",
-    "source": "NSE",
-    "company": "Jana Small Finance Bank Limited",
-    "scrip": "JSFB",
-    "headline": "Updates",
-    "date": "12-Nov-2026 15:09:21",
-    "url": "https://nsearchives.nseindia.com/corporate/amrita_singh_jana_bank_in_12112026150101_JHL_JCL_Amalgamation_Signed.pdf",
-    "summary": "Jana Small Finance Bank Limited announced that on November 11, 2026, it received a copy of an NCLT Chennai order approving the amalgamation of Jana Holdings Limited with Jana Capital Limited\u2014both promoter group companies. The bank clarified that it is not a party to the scheme, and the disclosure was made under SEBI LODR Regulations.",
-    "saved_at": "2026-11-12T13:00:17.466386"
-  },
-  {
     "id": "NSE_106858514",
     "source": "NSE",
     "company": "Precot Limited",
@@ -1395,5 +1362,16 @@
     "url": "https://nsearchives.nseindia.in/corporate/MIRZAINT_11122026120926_Letter_to_SE_11122026.pdf",
     "summary": "Mirza International Limited's Board has approved a composite scheme of arrangement to demerge its Sahjani and Greater Noida Footwear Divisions into two wholly owned subsidiaries, Mirza Footwear Limited and Mirza Global Limited, as a going concern. The scheme involves cancelling the existing share capital of the resulting companies, issuing fresh equity shares, and proportionately reducing Mirza International's share capital. The arrangement is subject to approvals from stock exchanges, SEBI, shareholders, creditors, and sanction by the NCLT.",
     "saved_at": "2026-12-11T21:30:27.069011"
+  },
+  {
+    "id": "NSE_106885749",
+    "source": "NSE",
+    "company": "Prime Focus Limited",
+    "scrip": "PFOCUS",
+    "headline": "Other Restructuring",
+    "date": "12-Dec-2026 22:24:50",
+    "url": "https://nsearchives.nseindia.in/corporate/PFOCUS_12122026222430_outcome_of_board_meeting_on_December_12_2026.pdf",
+    "summary": "Prime Focus Limited's Board approved a 3:1 bonus issue of fully paid-up equity shares and an increase in authorised share capital from Rs. 100 crore to Rs. 500 crore, both subject to shareholder approval. The Board also authorised the Company Secretary to seek in-principle listing approval from BSE and NSE within five working days, and approved material related party transactions for platform license arrangements between DNEG Limited and Brahma AI Services UK Limited and Brahma AI ME Ltd.",
+    "saved_at": "2026-12-13T03:14:09.830115"
   }
 ]
