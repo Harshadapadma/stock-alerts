@@ -1,27 +1,5 @@
 [
   {
-    "id": "NSE_106862090",
-    "source": "NSE",
-    "company": "Cyber Media (India) Limited",
-    "scrip": "CYBERMEDIA",
-    "headline": "Copy of Newspaper Publication",
-    "date": "16-Nov-2026 13:29:33",
-    "url": "https://nsearchives.nseindia.in/corporate/CYBERMEDIA_16112026132918_cmilnpadnotice.pdf",
-    "summary": "Cyber Media (India) Limited has submitted to the Exchange a copy of the newspaper publication regarding notices for meetings of its Equity Shareholders and Unsecured Creditors. The meetings are being convened pursuant to an order dated October 16, 2026, issued by the Hon'ble National Company Law Tribunal, Delhi Bench.",
-    "saved_at": "2026-11-16T15:37:42.004737"
-  },
-  {
-    "id": "NSESME_106862076",
-    "source": "NSE-SME",
-    "company": "Cyber Media Research & Services Limited",
-    "scrip": "CMRSL",
-    "headline": "Copy of Newspaper Publication",
-    "date": "16-Nov-2026 13:20:04",
-    "url": "https://nsearchives.nseindia.in/corporate/CMRSL_16112026131942_cmrslnpadnotice.pdf",
-    "summary": "Cyber Media Research & Services Limited has published a newspaper notice convening meetings of its equity shareholders and unsecured creditors. The meetings are being held pursuant to an October 16, 2026 order from the National Company Law Tribunal's Delhi Bench. The company provided the publication copy to the Exchange.",
-    "saved_at": "2026-11-16T15:37:43.252202"
-  },
-  {
     "id": "NSE_106862934",
     "source": "NSE",
     "company": "Shalimar Paints Limited",
@@ -1373,5 +1351,148 @@
     "url": "https://nsearchives.nseindia.in/corporate/IKS2006_16122026112005_MergerSEDisclosure16Dec026SEUpload.pdf",
     "summary": "Inventurus Knowledge Solutions Limited announced two mergers involving its wholly owned step-down subsidiaries: Healthland Holding Inc. and Healthland, Inc. will merge into TruBridge, Inc., and iNetXperts, Corp. will also merge into TruBridge, Inc. Both transactions involve subsidiaries being absorbed into TruBridge, Inc., another wholly owned step-down subsidiary of the company.",
     "saved_at": "2026-12-16T11:53:25.993348"
+  },
+  {
+    "id": "NSE_106889111",
+    "source": "NSE",
+    "company": "JSW Energy Limited",
+    "scrip": "JSWENERGY",
+    "headline": "General Updates",
+    "date": "16-Dec-2026 21:47:53",
+    "url": "https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_16122026214735_SEintimationeffectivedate.pdf",
+    "summary": "JSW Energy Limited has notified the Exchange of the effective date of the Scheme of Arrangement between GE Power India Limited (the Demerged Company) and JSW Energy Limited (the Resulting Company) and their respective shareholders, under Sections 230 to 232 of the Companies Act, 2013. The announcement confirms the Scheme has become effective.",
+    "saved_at": "2026-12-16T20:56:59.443199"
+  },
+  {
+    "id": "NSE_106889110",
+    "source": "NSE",
+    "company": "GE Power India Limited",
+    "scrip": "GVPIL",
+    "headline": "General Updates",
+    "date": "16-Dec-2026 21:46:39",
+    "url": "https://nsearchives.nseindia.in/corporate/GEPIL_16122026214207_GEPIL-SEDisclosureproposedEffectiveDate.pdf",
+    "summary": "GE Power India Limited has notified the Exchange under SEBI Regulation 30 that the scheme of arrangement has become effective. The announcement provides the Effective Date of the scheme.",
+    "saved_at": "2026-12-16T20:57:00.059147"
+  },
+  {
+    "id": "NSE_106889088",
+    "source": "NSE",
+    "company": "Delta Corp Limited",
+    "scrip": "DELTACORP",
+    "headline": "Scheme of Arrangement",
+    "date": "16-Dec-2026 20:53:58",
+    "url": "https://nsearchives.nseindia.in/corporate/DELTACORP_16122026205237_DCLpdf.pdf",
+    "summary": "Delta Corp Limited announced that the National Company Law Tribunal (NCLT), Mumbai Bench, has uploaded an order dated December 16, 2026, sanctioning a composite scheme of arrangement involving Delta Corp, Deltin Hotel & Resorts, Delta Penland, and Deltin Cruises and Entertainment. The scheme provides for the demerger of two undertakings from Delta Corp into DHRPL and DPL, reduction of DPL's pre-scheme share capital, and amalgamation of DCEPL with Delta Corp. The company will keep stakeholders updated on further developments.",
+    "saved_at": "2026-12-16T20:57:00.877997"
+  },
+  {
+    "id": "NSE_106889063",
+    "source": "NSE",
+    "company": "Sagar Cements Limited",
+    "scrip": "SAGCEM",
+    "headline": "Amalgamation/Merger",
+    "date": "16-Dec-2026 20:08:01",
+    "url": "https://nsearchives.nseindia.in/corporate/SAGCEM_16122026200753_SCLUnsecuredCreditors16122026.pdf",
+    "summary": "Sagar Cements Limited has notified the Exchange of a notice convening a meeting of its Unsecured Creditors, pursuant to a November 30, 2026 order from the NCLT Hyderabad Bench. The meeting relates to the Scheme of Amalgamation of Andhra Cements Limited (transferor) with Sagar Cements Limited (transferee).",
+    "saved_at": "2026-12-16T20:57:01.627704"
+  },
+  {
+    "id": "NSE_106889061",
+    "source": "NSE",
+    "company": "Sagar Cements Limited",
+    "scrip": "SAGCEM",
+    "headline": "Shareholders meeting",
+    "date": "16-Dec-2026 20:06:15",
+    "url": "https://nsearchives.nseindia.in/corporate/SAGCEM_16122026200601_SCLUnsecuredCreditors16122026.pdf",
+    "summary": "Sagar Cements Limited has notified the Exchange of a notice convening a meeting of its Unsecured Creditors, pursuant to a November 30, 2026 order from the NCLT Hyderabad Bench. The meeting relates to the Scheme of Amalgamation of Andhra Cements Limited (transferor) with Sagar Cements Limited (transferee).",
+    "saved_at": "2026-12-16T20:57:02.304611"
+  },
+  {
+    "id": "NSE_106889059",
+    "source": "NSE",
+    "company": "JSW Steel Limited",
+    "scrip": "JSWSTEEL",
+    "headline": "Record Date",
+    "date": "16-Dec-2026 20:05:01",
+    "url": "https://nsearchives.nseindia.in/corporate/DivyaMascarenhas_16122026200433_JSWSLRecordDateIntimation16December2026.pdf",
+    "summary": "JSW Steel has fixed December 29, 2026 as the Record Date to determine eligible shareholders of the Transferor Company for allotment of Transferee Company securities under the sanctioned Scheme. Eligible shareholders will receive 10 fully paid-up equity shares of Re. 1 each in the Transferee Company for every 156 fully paid-up equity shares of Rs. 10 each held in the Transferor Company. The newly issued shares are proposed to be listed on the Stock Exchanges and will remain frozen in the depositories until listing/trading directions are issued.",
+    "saved_at": "2026-12-16T20:57:03.513456"
+  },
+  {
+    "id": "NSE_106889049",
+    "source": "NSE",
+    "company": "Sagar Cements Limited",
+    "scrip": "SAGCEM",
+    "headline": "Shareholders meeting",
+    "date": "16-Dec-2026 19:56:43",
+    "url": "https://nsearchives.nseindia.in/corporate/SAGCEM_16122026195634_SclESHM16122026.pdf",
+    "summary": "Sagar Cements Limited has notified the Exchange of a notice convening a meeting of its equity shareholders, pursuant to a November 30, 2026 order from the NCLT Hyderabad Bench. The meeting concerns the Scheme of Amalgamation of Andhra Cements Limited (transferor) with Sagar Cements Limited (transferee).",
+    "saved_at": "2026-12-16T20:57:04.247903"
+  },
+  {
+    "id": "NSE_106889046",
+    "source": "NSE",
+    "company": "Knowledge Marine & Engineering Works Limited",
+    "scrip": "KMEW",
+    "headline": "Amalgamation/Merger",
+    "date": "16-Dec-2026 19:55:07",
+    "url": "https://nsearchives.nseindia.in/corporate/KMEW_16122026195452_Intimation-_Letter_to_shareholders-s.pdf",
+    "summary": "Knowledge Marine & Engineering Works Limited announced that, per the NCLT Mumbai Bench order dated December 2, 2026, it has dispatched notices to equity shareholders (as on December 11, 2026) regarding the Scheme of Amalgamation of Indian Ports Dredging Private Limited and Knowledge Infra Ports Private Limited into the Company. Shareholders may submit representations, if any, on the Scheme within 30 days of receiving the notice, with a copy simultaneously served on the Company's registered office or at listing@kmew.in. The NCLT has dispensed with the requirement of convening a shareholders' meeting to approve the Scheme.",
+    "saved_at": "2026-12-16T20:57:05.707189"
+  },
+  {
+    "id": "NSE_106889044",
+    "source": "NSE",
+    "company": "JSW Steel Limited",
+    "scrip": "JSWSTEEL",
+    "headline": "Record Date",
+    "date": "16-Dec-2026 19:51:14",
+    "url": "https://nsearchives.nseindia.in/corporate/DivyaMascarenhas_16122026194846_JSWSLRecordDateIntimation16December2026.pdf",
+    "summary": "JSW Steel Limited has fixed December 29, 2026 as the Record Date to determine eligible shareholders of the Transferor Company who will receive securities of the Transferee Company under the sanctioned Scheme. Eligible shareholders will receive 10 fully paid-up equity shares of Re. 1 each in the Transferee Company for every 156 fully paid-up equity shares of Rs. 10 each held in the Transferor Company. The newly issued shares are proposed to be listed on the Stock Exchanges and will remain frozen in the depositories' system until relevant listing/trading directions are issued.",
+    "saved_at": "2026-12-16T20:57:06.579181"
+  },
+  {
+    "id": "NSE_106889006",
+    "source": "NSE",
+    "company": "Andhra Cements Limited",
+    "scrip": "ACL",
+    "headline": "Shareholders meeting",
+    "date": "16-Dec-2026 19:05:56",
+    "url": "https://nsearchives.nseindia.in/corporate/ANDHRACEMENT_16122026190543_ACLUnsecuredCreditors16122026.pdf",
+    "summary": "Andhra Cements Limited has issued a notice convening a meeting of its unsecured creditors on 21st January 2027 at 2:30 PM. The meeting is being held pursuant to an order passed by the Hon'ble NCLT, Hyderabad Bench, regarding the scheme of amalgamation of Andhra Cements Limited (Transferor Company) with Sagar Cements Limited (Transferee Company).",
+    "saved_at": "2026-12-16T20:57:07.228508"
+  },
+  {
+    "id": "NSE_106889001",
+    "source": "NSE",
+    "company": "Andhra Cements Limited",
+    "scrip": "ACL",
+    "headline": "General Updates",
+    "date": "16-Dec-2026 19:03:55",
+    "url": "https://nsearchives.nseindia.in/corporate/ANDHRACEMENT_16122026190346_ACLUnsecuredCreditors16122026.pdf",
+    "summary": "Andhra Cements Limited has issued a notice convening a meeting of its unsecured creditors on 21st January 2027 at 2:30 PM. The meeting is being held pursuant to an order passed by the Hon'ble NCLT, Hyderabad Bench, in connection with the scheme of amalgamation of Andhra Cements Limited (Transferor Company) with Sagar Cements Limited (Transferee Company).",
+    "saved_at": "2026-12-16T20:57:07.968569"
+  },
+  {
+    "id": "NSE_106888906",
+    "source": "NSE",
+    "company": "NHPC Limited",
+    "scrip": "NHPC",
+    "headline": "General Updates",
+    "date": "16-Dec-2026 18:00:18",
+    "url": "https://nsearchives.nseindia.in/corporate/NHPC_16122026175958_STX_Amalgamation_JPCL_.pdf",
+    "summary": "NHPC Limited announced that the amalgamation of Jalpower Corporation Limited (transferor company) into NHPC Limited (transferee company) has been completed, with the scheme becoming effective on 16.12.2026 following the filing of the MCA order with the Registrar of Companies. The related disclosure under SEBI LODR Regulations, 2015 was already intimated vide letter dated 10.11.2022.",
+    "saved_at": "2026-12-16T20:57:08.943013"
+  },
+  {
+    "id": "NSESME_106889054",
+    "source": "NSE-SME",
+    "company": "Aesthetik Engineers Limited",
+    "scrip": "AESTHETIK",
+    "headline": "Record Date",
+    "date": "16-Dec-2026 20:02:00",
+    "url": "https://nsearchives.nseindia.in/corporate/AESTHETIK_16122026195740_nse_intimation_record_date_signed.pdf",
+    "summary": "Aesthetik Engineers Limited has notified the Exchange that the record date for its merger/hive-off is 29-Dec-2026. Shareholders should note this date for determining eligibility in connection with the corporate action.",
+    "saved_at": "2026-12-16T20:57:09.724069"
   }
 ]
