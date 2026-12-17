@@ -1,16 +1,5 @@
 [
   {
-    "id": "NSE_106862934",
-    "source": "NSE",
-    "company": "Shalimar Paints Limited",
-    "scrip": "SHALPAINTS",
-    "headline": "Amalgamation/Merger",
-    "date": "16-Nov-2026 22:06:41",
-    "url": "https://nsearchives.nseindia.in/corporate/SHALPAINTS_16112026220623_BSENSENOV16.pdf",
-    "summary": "Shalimar Paints Limited's Board has approved a Scheme of Amalgamation under which Hella Infra Market Limited (HIML) will merge into Shalimar Paints (SPL), subject to approvals from shareholders, creditors, stock exchanges, NCLT, SEBI, and other regulators. The Board also approved supporting documents including valuation reports recommending share and NCD exchange ratios, fairness opinions from an independent merchant banker, and reports from the Audit Committee and Committee of Independent Directors. A postal ballot notice has been approved, with the commencement date to be intimated separately.",
-    "saved_at": "2026-11-16T23:50:48.480156"
-  },
-  {
     "id": "NSE_106864101",
     "source": "NSE",
     "company": "SBI Funds Management Limited",
@@ -1494,5 +1483,16 @@
     "url": "https://nsearchives.nseindia.in/corporate/AESTHETIK_16122026195740_nse_intimation_record_date_signed.pdf",
     "summary": "Aesthetik Engineers Limited has notified the Exchange that the record date for its merger/hive-off is 29-Dec-2026. Shareholders should note this date for determining eligibility in connection with the corporate action.",
     "saved_at": "2026-12-16T20:57:09.724069"
+  },
+  {
+    "id": "NSESME_106889726",
+    "source": "NSE-SME",
+    "company": "Vilin Bio Med Limited",
+    "scrip": "VILINBIO",
+    "headline": "Copy of Newspaper Publication",
+    "date": "17-Dec-2026 13:17:30",
+    "url": "https://nsearchives.nseindia.in/corporate/VILIN2005_17122026131714_VILINPAPERADV.pdf",
+    "summary": "Vilin Bio Med Limited has notified the Exchange of a newspaper publication regarding the hearing of a Company Petition on January 08, 2027, issued per directions from the Hon'ble National Company Law Tribunal, Hyderabad Bench-I, order dated November 06, 2026. The petition concerns the Scheme of Amalgamation between Chemgenix Laboratories Private Limited (Transferor Company) and Vilin Bio Med Limited (Transferee Company), along with their respective shareholders and creditors.",
+    "saved_at": "2026-12-17T07:49:07.047689"
   }
 ]
