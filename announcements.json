@@ -1,16 +1,5 @@
 [
   {
-    "id": "NSE_106864970",
-    "source": "NSE",
-    "company": "AYM Syntex Limited",
-    "scrip": "AYMSYNTEX",
-    "headline": "Amalgamation/Merger",
-    "date": "18-Nov-2026 16:21:05",
-    "url": "https://nsearchives.nseindia.in/corporate/AYMSYNTEX_18112026162041_Intimationonpronouncement181126.pdf",
-    "summary": "AYM Syntex Limited announced that the NCLT Mumbai Bench has sanctioned its Scheme of Amalgamation/Merger under Sections 230-232 of the Companies Act, 2013, making the Scheme effective upon such sanction per Clause 20. The certified order is awaited and will be disclosed to the stock exchanges once received.",
-    "saved_at": "2026-11-18T14:28:34.910252"
-  },
-  {
     "id": "NSE_106866828",
     "source": "NSE",
     "company": "Inventurus Knowledge Solutions Limited",
@@ -1538,5 +1527,115 @@
     "url": "https://nsearchives.nseindia.in/corporate/APARINDSSM_18122026131129_IntimationofPromoterMerger.pdf",
     "summary": "Apar Industries Limited informed that the Regional Director approved the amalgamation of promoter group entity Apar Corporation Private Limited (which held 84,353 shares, or 0.20% of the company) into Catalis World Private Limited, effective December 16, 2026. All assets and liabilities, including the shares, have vested in the transferee company, so the aggregate promoter group shareholding remains unchanged. The transferee company will be renamed \"Apar Corporation Private Limited\" subject to approvals, with the change to be reflected in the December 2026 shareholding pattern.",
     "saved_at": "2026-12-18T08:13:36.607113"
+  },
+  {
+    "id": "NSE_106891388",
+    "source": "NSE",
+    "company": "Wipro Limited",
+    "scrip": "WIPRO",
+    "headline": "Amalgamation/Merger",
+    "date": "18-Dec-2026 19:27:22",
+    "url": "https://nsearchives.nseindia.in/corporate/Wipro_Secretarial_18122026192619_Merg.pdf",
+    "summary": "Wipro Limited announced that its step-down subsidiary Wipro Business Solutions GmbH has merged into fellow step-down subsidiary Wipro Technologies GmbH, effective December 18, 2026. The amalgamation involves two entities within Wipro's subsidiary structure.",
+    "saved_at": "2026-12-18T15:07:22.119745"
+  },
+  {
+    "id": "NSE_106891362",
+    "source": "NSE",
+    "company": "Ugro Capital Limited",
+    "scrip": "UGROCAP",
+    "headline": "Amalgamation/Merger",
+    "date": "18-Dec-2026 19:04:52",
+    "url": "https://nsearchives.nseindia.in/corporate/UGROCAP_18122026190347_UGROPronouncementoftheorder.pdf",
+    "summary": "UGRO Capital Limited announced that the National Company Law Tribunal (NCLT) has sanctioned the Scheme of Amalgamation between Profectus Capital Private Limited (Transferor Company) and UGRO Capital Limited (Transferee Company) under Sections 230-232 of the Companies Act, 2013. The order was pronounced on 18th December 2026, and a copy of the NCLT order is enclosed and will be made available on the company's website.",
+    "saved_at": "2026-12-18T15:07:22.957588"
+  },
+  {
+    "id": "NSE_106891353",
+    "source": "NSE",
+    "company": "SBI Funds Management Limited",
+    "scrip": "SBIFUNDS",
+    "headline": "Change in Management",
+    "date": "18-Dec-2026 19:01:07",
+    "url": "https://nsearchives.nseindia.in/corporate/SBIMF2026_18122026190010_BoardOutcome_signed.pdf",
+    "summary": "SBI Funds Management Limited announced that its Board of Directors approved the exclusion of Mr. Mohan Lal, Fund Manager \u2013 Alternatives, as Senior Management Personnel effective December 18, 2026, due to organizational restructuring. Mr. Lal will continue to be associated with the Company despite this change in his designation.",
+    "saved_at": "2026-12-18T15:07:23.708142"
+  },
+  {
+    "id": "NSE_106891338",
+    "source": "NSE",
+    "company": "EFC (I) Limited",
+    "scrip": "EFCIL",
+    "headline": "Demerger",
+    "date": "18-Dec-2026 18:48:37",
+    "url": "https://nsearchives.nseindia.in/corporate/EFCILTD_18122026184814_Intimation.pdf",
+    "summary": "EFC (I) Limited announced that the NCLT Mumbai Bench has sanctioned the Scheme of Arrangement (Demerger) between EFC Limited (wholly owned subsidiary/Demerged Company) and EFC (I) Limited (Resulting Company). The order, pronounced on December 18, 2026, contains certain typographical/clerical errors for which the Company will file a rectification application. A certified copy of the order is awaited and the rectified order will be submitted to the stock exchanges once received.",
+    "saved_at": "2026-12-18T15:07:24.493725"
+  },
+  {
+    "id": "NSE_106891295",
+    "source": "NSE",
+    "company": "Ambuja Cements Limited",
+    "scrip": "AMBUJACEM",
+    "headline": "Scheme of Arrangement",
+    "date": "18-Dec-2026 18:27:00",
+    "url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_18122026182529_ACL_Disclosure_NCLT_Order.pdf",
+    "summary": "The National Company Law Tribunal (Ahmedabad Bench) has sanctioned the Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited, with an appointed date of January 1, 2026. The scheme will become effective upon completion of the steps laid out in the Scheme, and Ambuja Cements will update the exchanges once it takes effect.",
+    "saved_at": "2026-12-18T15:07:25.169051"
+  },
+  {
+    "id": "NSE_106891293",
+    "source": "NSE",
+    "company": "Cyber Media (India) Limited",
+    "scrip": "CYBERMEDIA",
+    "headline": "Shareholders meeting",
+    "date": "18-Dec-2026 18:26:57",
+    "url": "https://nsearchives.nseindia.in/corporate/CYBERMEDIA_18122026182615_cmilroceedingunsecured.pdf",
+    "summary": "Cyber Media (India) Limited held a meeting of its unsecured creditors on December 18, 2026, via video conferencing, to consider and approve the Scheme of Merger by Absorption of Cyber Media Research & Services Limited into the company. The meeting, convened per NCLT directions and chaired by Mr. Rahul Bhatnagar, was validly constituted with 31 unsecured creditors attending, and no questions or clarifications were raised. The special resolution for the scheme was transacted at the meeting, with summary proceedings enclosed per SEBI regulations.",
+    "saved_at": "2026-12-18T15:07:26.093929"
+  },
+  {
+    "id": "NSE_106891287",
+    "source": "NSE",
+    "company": "Grasim Industries Limited",
+    "scrip": "GRASIM",
+    "headline": "General Updates",
+    "date": "18-Dec-2026 18:23:30",
+    "url": "https://nsearchives.nseindia.in/corporate/GRASIM_18122026182318_SEIntiamtionUpdateOnCompositeScheme.pdf",
+    "summary": "Grasim Industries Limited has issued a general update regarding a Composite Scheme of Arrangement, filed pursuant to SEBI Regulation 51(1). The announcement references Aditya Birla Renewables Limited and includes its corporate and contact details. No specific transactional details or effective dates are disclosed in the notice.",
+    "saved_at": "2026-12-18T15:07:26.850000"
+  },
+  {
+    "id": "NSE_106891283",
+    "source": "NSE",
+    "company": "ACC Limited",
+    "scrip": "ACC",
+    "headline": "Scheme of Arrangement",
+    "date": "18-Dec-2026 18:22:12",
+    "url": "https://nsearchives.nseindia.in/corporate/ACC_1_18122026182145_ACC_Disclosure_NCLT_Order.pdf",
+    "summary": "The National Company Law Tribunal (Ahmedabad Bench) has sanctioned the Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited. The Scheme has an Appointed Date of January 1, 2026, and will become effective upon completion of the steps laid out in the Scheme. ACC Limited will update the exchanges once the Scheme becomes effective.",
+    "saved_at": "2026-12-18T15:07:27.617128"
+  },
+  {
+    "id": "NSE_106891078",
+    "source": "NSE",
+    "company": "Bluspring Enterprises Limited",
+    "scrip": "BLUSPRING",
+    "headline": "General Updates",
+    "date": "18-Dec-2026 16:37:06",
+    "url": "https://nsearchives.nseindia.in/corporate/BLUSPRING_18122026163453_Reg_30_Merger_BNHOPL_SESI.pdf",
+    "summary": "The Regional Director (NR-I), Ministry of Corporate Affairs, has approved the Scheme of Amalgamation of Bluspring New Horizon One Private Limited (a wholly-owned subsidiary) with STEAG Energy Services (India) Private Limited (a wholly-owned step-down subsidiary), effective upon filing of the certified order in e-Form INC-28 with the respective Registrars of Companies (appointed date: July 1, 2026). Upon effectiveness, the transferor company will cease to exist, and STEAG Energy Services will become a direct wholly-owned subsidiary of Bluspring Enterprises Limited. The amalgamation is an internal group restructuring involving no cash consideration, no share issuance, and no change to the company's shareholding pattern.",
+    "saved_at": "2026-12-18T15:07:28.836131"
+  },
+  {
+    "id": "NSESME_106891274",
+    "source": "NSE-SME",
+    "company": "Cyber Media Research & Services Limited",
+    "scrip": "CMRSL",
+    "headline": "Shareholders meeting",
+    "date": "18-Dec-2026 18:17:24",
+    "url": "https://nsearchives.nseindia.in/corporate/CMRSL_18122026181701_cmrslproceedingnsecured.pdf",
+    "summary": "Cyber Media Research & Services Limited announced that its meeting of unsecured creditors, convened per NCLT directions, was held on December 18, 2026 via video conferencing and was validly constituted with requisite quorum. The meeting sought approval of the Scheme of Merger by Absorption of the company into Cyber Media (India) Limited, with voting conducted through remote e-voting and e-voting during the meeting.",
+    "saved_at": "2026-12-18T15:07:29.727791"
   }
 ]
