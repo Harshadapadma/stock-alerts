@@ -1,38 +1,5 @@
 [
   {
-    "id": "NSE_106864101",
-    "source": "NSE",
-    "company": "SBI Funds Management Limited",
-    "scrip": "SBIFUNDS",
-    "headline": "Change in Management",
-    "date": "17-Nov-2026 19:25:44",
-    "url": "https://nsearchives.nseindia.in/corporate/SBIMF2026_17112026192434_BoardOutcome_signed.pdf",
-    "summary": "SBI Funds Management Limited announced that Mr. Mahesh Chhabria will cease to be a Senior Management Personnel effective November 17, 2026, due to organizational restructuring. The change was disclosed to the Exchange as a management update.",
-    "saved_at": "2026-11-17T17:03:29.221561"
-  },
-  {
-    "id": "NSE_106863932",
-    "source": "NSE",
-    "company": "Bharat Forge Limited",
-    "scrip": "BHARATFORG",
-    "headline": "Amalgamation/Merger",
-    "date": "17-Nov-2026 18:03:09",
-    "url": "https://nsearchives.nseindia.in/corporate/ANILSHINDE_17112026175519_SEIntimationMerger_Final_1_sd.pdf",
-    "summary": "Bharat Forge Limited announced that the Regional Director, Western Region, has approved the merger of Ferrovia Transrail Solutions Private Limited (a wholly owned step-down subsidiary) with BF Infrastructure Limited (a wholly owned subsidiary) under Section 233 of the Companies Act, 2013. The scheme became effective on November 17, 2026, upon filing with the Registrar of Companies, Maharashtra, following which FTSPL stands dissolved and ceases to be a step-down subsidiary. The merger, undertaken to create operational synergies between the complementary EPC and infrastructure businesses, involved no cash consideration or new share issuance and does not affect Bharat Forge's shareholding pattern.",
-    "saved_at": "2026-11-17T17:03:30.707743"
-  },
-  {
-    "id": "NSE_106863613",
-    "source": "NSE",
-    "company": "Pondy Oxides & Chemicals Limited",
-    "scrip": "POCL",
-    "headline": "Amalgamation/Merger",
-    "date": "17-Nov-2026 14:49:24",
-    "url": "https://nsearchives.nseindia.in/corporate/POCL_17112026140935_Amalgamationfinal_SD.pdf",
-    "summary": "Pondy Oxides & Chemicals Limited has filed a merger application involving POCL Future Tech Private Limited as the transferor company, submitted under Section 133 of the Companies Act, 2013. The transferor company has 7 equity shareholders and 1 secured creditor, all of whom have given 100% consent by affidavit, and it has sought to dispense with their respective meetings.",
-    "saved_at": "2026-11-17T17:03:32.042299"
-  },
-  {
     "id": "NSE_106864970",
     "source": "NSE",
     "company": "AYM Syntex Limited",
@@ -1560,5 +1527,16 @@
     "url": "https://nsearchives.nseindia.in/corporate/VILIN2005_17122026133606_VILININTERIMORDER.pdf",
     "summary": "Vilin Bio Med Limited announced that the NCLT Hyderabad Bench passed an Interim Order dated 6 November 2026 in connection with the second motion petition for the Scheme of Amalgamation between Chemgenix Laboratories Private Limited (Transferor) and Vilin Bio Med Limited (Transferee). The Company confirmed it has duly complied with the directions stipulated in the Interim Order and is submitting the order to the Stock Exchange for its records. A copy of the order is enclosed and also available on the Company's website.",
     "saved_at": "2026-12-17T14:44:51.618907"
+  },
+  {
+    "id": "NSE_106890853",
+    "source": "NSE",
+    "company": "Apar Industries Limited",
+    "scrip": "APARINDS",
+    "headline": "Updates",
+    "date": "18-Dec-2026 13:11:51",
+    "url": "https://nsearchives.nseindia.in/corporate/APARINDSSM_18122026131129_IntimationofPromoterMerger.pdf",
+    "summary": "Apar Industries Limited informed that the Regional Director approved the amalgamation of promoter group entity Apar Corporation Private Limited (which held 84,353 shares, or 0.20% of the company) into Catalis World Private Limited, effective December 16, 2026. All assets and liabilities, including the shares, have vested in the transferee company, so the aggregate promoter group shareholding remains unchanged. The transferee company will be renamed \"Apar Corporation Private Limited\" subject to approvals, with the change to be reflected in the December 2026 shareholding pattern.",
+    "saved_at": "2026-12-18T08:13:36.607113"
   }
 ]
