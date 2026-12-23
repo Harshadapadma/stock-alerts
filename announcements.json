@@ -1,16 +1,5 @@
 [
   {
-    "id": "NSE_106868387",
-    "source": "NSE",
-    "company": "Tata Steel Limited",
-    "scrip": "TATASTEEL",
-    "headline": "Sale or disposal",
-    "date": "22-Nov-2026 19:11:26",
-    "url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_22112026191002_Board_Outcome_signed.pdf",
-    "summary": "Tata Steel Limited has entered into a Business Transfer Agreement (BTA) for the sale of its Tubes Business to APL Apollo Tubes Limited for a cash consideration of up to \u20b911,700 crore. The Tubes Business contributed approximately \u20b911,375 crore in turnover (8.14% of standalone turnover) and \u20b93,274 crore in net worth during FY2026. The transaction, which is not a related party transaction, is expected to be completed on or before March 31, 2028, subject to regulatory approvals and satisfaction of conditions precedent.",
-    "saved_at": "2026-11-22T16:26:29.543769"
-  },
-  {
     "id": "NSE_106869209",
     "source": "NSE",
     "company": "CIE Automotive India Limited",
@@ -1758,5 +1747,27 @@
     "url": "https://nsearchives.nseindia.in/corporate/EMAIN_22122026153659_Intimation_of_Postal_Ballot_Notice.pdf",
     "summary": "EMA Partners India Limited has notified the Exchange of a Postal Ballot Notice seeking shareholder approval for the merger of three transferor companies\u2014EMA Partners Executive Search Private Limited, Emagine People Technologies Private Limited, and EMA Decision Dynamics Private Limited\u2014into EMA Partners India Limited. The amalgamation will be carried out through the fast-track merger route under Section 233 of the Companies Act, 2013.",
     "saved_at": "2026-12-22T15:53:51.129050"
+  },
+  {
+    "id": "NSE_106895904",
+    "source": "NSE",
+    "company": "Anant Raj Limited",
+    "scrip": "ANANTRAJ",
+    "headline": "Scheme of Arrangement",
+    "date": "23-Dec-2026 19:44:26",
+    "url": "https://nsearchives.nseindia.in/corporate/ANANTRAJ_23122026194334_Intimation_NOC_23122026.pdf",
+    "summary": "Anant Raj Limited has received no-objection letters from the stock exchanges regarding a Composite Scheme of Arrangement involving the company, Anant Raj Cloud Private Limited, and Ashok Cloud Limited. This exchange filing confirms regulatory clearance from the bourses for the proposed arrangement.",
+    "saved_at": "2026-12-23T15:39:13.585653"
+  },
+  {
+    "id": "NSE_106895884",
+    "source": "NSE",
+    "company": "Indegene Limited",
+    "scrip": "INDGN",
+    "headline": "Amalgamation/Merger",
+    "date": "23-Dec-2026 19:25:48",
+    "url": "https://nsearchives.nseindia.in/corporate/INDEGENE_23122026192452_tofileseintimationmerger.pdf",
+    "summary": "Indegene Limited announced that the upstream merger of CAKE Kommunikations GmbH into Cake Kommunikations Holding GmbH\u2014both indirect wholly owned Austrian subsidiaries\u2014was registered with the Austrian Commercial Register on 23 December 2026, with the transferor entity ceasing to exist and the surviving entity renamed CAKE Kommunikations GmbH. The merger is part of an internal reorganization and has no material impact on Indegene's business operations, shareholding pattern, or financial position.",
+    "saved_at": "2026-12-23T15:39:14.417774"
   }
 ]
