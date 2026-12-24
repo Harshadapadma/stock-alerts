@@ -1,27 +1,5 @@
 [
   {
-    "id": "NSE_106869209",
-    "source": "NSE",
-    "company": "CIE Automotive India Limited",
-    "scrip": "CIEINDIA",
-    "headline": "Copy of Newspaper Publication",
-    "date": "23-Nov-2026 19:01:17",
-    "url": "https://nsearchives.nseindia.in/corporate/Mahindracie_23112026190101_SEintimation.pdf",
-    "summary": "CIE Automotive India Limited has notified the Exchange of a newspaper publication regarding a Notice of Joint Petition for a Scheme of Merger by Absorption. Under the scheme, CIE Aluminium Casting India Limited (the Transferor Company) will merge into CIE Automotive India Limited (the Transferee Company).",
-    "saved_at": "2026-11-23T22:45:03.257679"
-  },
-  {
-    "id": "NSE_106869038",
-    "source": "NSE",
-    "company": "63 moons technologies limited",
-    "scrip": "63MOONS",
-    "headline": "Press Release",
-    "date": "23-Nov-2026 17:25:26",
-    "url": "https://nsearchives.nseindia.in/corporate/63MOONS_23112026172140_ExchangeDisclosure23112026.pdf",
-    "summary": "63 moons technologies limited has notified the Exchange of a press release dated November 23, 2026, regarding payouts to specified creditors under the Scheme of Arrangement between National Spot Exchange Limited and its specified creditors. The announcement was filed with the Exchange as a press release disclosure.",
-    "saved_at": "2026-11-23T22:45:04.143562"
-  },
-  {
     "id": "NSE_106869940",
     "source": "NSE",
     "company": "GOCL Corporation Limited",
@@ -1769,5 +1747,49 @@
     "url": "https://nsearchives.nseindia.in/corporate/INDEGENE_23122026192452_tofileseintimationmerger.pdf",
     "summary": "Indegene Limited announced that the upstream merger of CAKE Kommunikations GmbH into Cake Kommunikations Holding GmbH\u2014both indirect wholly owned Austrian subsidiaries\u2014was registered with the Austrian Commercial Register on 23 December 2026, with the transferor entity ceasing to exist and the surviving entity renamed CAKE Kommunikations GmbH. The merger is part of an internal reorganization and has no material impact on Indegene's business operations, shareholding pattern, or financial position.",
     "saved_at": "2026-12-23T15:39:14.417774"
+  },
+  {
+    "id": "NSE_106896691",
+    "source": "NSE",
+    "company": "Heritage Foods Limited",
+    "scrip": "HERITGFOOD",
+    "headline": "Copy of Newspaper Publication",
+    "date": "24-Dec-2026 12:30:16",
+    "url": "https://nsearchives.nseindia.in/corporate/HERITGFOOD_24122026122946_NewsPaper_Add.pdf",
+    "summary": "Heritage Foods Limited has notified the Exchange of a newspaper publication regarding the Notice of Hearing of a Joint Company Petition for the Scheme of Amalgamation of Heritage Novandie Foods Limited with Heritage Foods Limited. The announcement provides a copy of the newspaper publication related to this hearing notice.",
+    "saved_at": "2026-12-24T07:31:17.241332"
+  },
+  {
+    "id": "NSE_106896497",
+    "source": "NSE",
+    "company": "Mangalam Drugs And Organics Limited",
+    "scrip": "MANGALAM",
+    "headline": "Amalgamation/Merger",
+    "date": "24-Dec-2026 11:32:59",
+    "url": "https://nsearchives.nseindia.in/corporate/MANGALAM_24122026113146_ordersview_signed.pdf",
+    "summary": "Mangalam Drugs And Organics Limited has filed a merger scheme before the tribunal, with shareholder and unsecured creditor meetings held on 12.08.2025 and compliance affidavits filed on 14.11.2025. The scheme involves the merger by absorption of transferor companies (including a wholly owned subsidiary) into the transferee company, with an appointed date of 1st April 2024. The company states the merger is intended to consolidate group business activities, achieve economies of scale, improve financial leverage, and reduce managerial overlaps and compliance costs.",
+    "saved_at": "2026-12-24T07:31:18.688063"
+  },
+  {
+    "id": "NSE_106896469",
+    "source": "NSE",
+    "company": "Tata Steel Limited",
+    "scrip": "TATASTEEL",
+    "headline": "Scheme of Arrangement",
+    "date": "24-Dec-2026 11:19:02",
+    "url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_24122026111756_BSENSE_signed.pdf",
+    "summary": "Tata Steel Limited has received a certified true copy of the NCLT Cuttack Bench order approving the Scheme of Amalgamation between Tata Steel Limited and Neelachal Ispat Nigam Limited and their respective shareholders. The order sanctions the amalgamation of the two companies.",
+    "saved_at": "2026-12-24T07:31:19.929811"
+  },
+  {
+    "id": "NSE_106896460",
+    "source": "NSE",
+    "company": "Tata Steel Limited",
+    "scrip": "TATASTEEL",
+    "headline": "Amalgamation/Merger",
+    "date": "24-Dec-2026 11:16:13",
+    "url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_24122026110710_BSENSE_signed.pdf",
+    "summary": "Tata Steel Limited has received a certified true copy of the NCLT Cuttack Bench order approving the Scheme of Amalgamation between Tata Steel Limited and Neelachal Ispat Nigam Limited and their respective shareholders. The order sanctions the merger of the two companies.",
+    "saved_at": "2026-12-24T07:31:21.308452"
   }
 ]
