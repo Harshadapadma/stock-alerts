@@ -1,27 +1,5 @@
 [
   {
-    "id": "NSE_106869940",
-    "source": "NSE",
-    "company": "GOCL Corporation Limited",
-    "scrip": "GOCLCORP",
-    "headline": "Shareholders meeting",
-    "date": "24-Nov-2026 22:50:20",
-    "url": "https://nsearchives.nseindia.in/corporate/GULFCORP_24112026224525_SummaryProceedingsandVotingResults24112026Signed.pdf",
-    "summary": "GOCL Corporation Limited informed the Exchange about the proceedings of its NCLT-convened meeting of equity shareholders held on November 24, 2026. The company also submitted the Scrutinizer's report along with the voting results to the Exchange.",
-    "saved_at": "2026-11-24T18:19:08.572778"
-  },
-  {
-    "id": "NSE_106869563",
-    "source": "NSE",
-    "company": "Kalpataru Limited",
-    "scrip": "KALPATARU",
-    "headline": "Scheme of Arrangement",
-    "date": "24-Nov-2026 13:17:33",
-    "url": "https://nsearchives.nseindia.in/corporate/ravi_sah_24112026131637_Reg_30_disclosure_-_RD_order_for_merger_of_K_Hills.pdf",
-    "summary": "Kalpataru Limited announced it has received the Regional Director's confirmation order for a Scheme of Arrangement involving the merger by absorption of Kalpataru Hills Residency Private Limited, a step-down wholly-owned subsidiary, into Kalpataru Properties (Thane) Limited, a wholly-owned subsidiary of the Company.",
-    "saved_at": "2026-11-24T18:19:09.406822"
-  },
-  {
     "id": "NSE_106870809",
     "source": "NSE",
     "company": "Arisinfra Solutions Limited",
@@ -1835,5 +1813,16 @@
     "url": "https://nsearchives.nseindia.in/corporate/JUBLFOOD_24122026152331_STX_Merger.pdf",
     "summary": "Jubilant FoodWorks announced that its step-down subsidiaries Fides Food Systems B.V. and Fidesrus B.V. will merge into DP Eurasia B.V., another step-down subsidiary, following board approvals on December 24, 2026. The merger, effective January 1, 2027, aims to simplify the overseas corporate structure and improve operational efficiency, with no cash consideration, securities issuance, or share-exchange ratio involved. The transaction is subject to regulatory approvals under Netherlands law.",
     "saved_at": "2026-12-24T15:06:53.447219"
+  },
+  {
+    "id": "NSE_106897901",
+    "source": "NSE",
+    "company": "Bkm Industries Limited",
+    "scrip": "BKMINDST",
+    "headline": "Updates",
+    "date": "24-Dec-2026 21:47:56",
+    "url": "https://nsearchives.nseindia.in/corporate/BKMINDST_24122026214549_BKM_Press_release.pdf",
+    "summary": "Bkm Industries Limited has completed the NSDL/CDSL corporate action under its NCLT-approved Scheme of Arrangement, implementing a revised entitlement of 1 equity share for every 33.136 existing shares. The company received listing approvals from BSE and NSE on November 5, 2026, and is now awaiting trading approvals from the exchanges.",
+    "saved_at": "2026-12-24T20:38:39.962980"
   }
 ]
