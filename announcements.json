@@ -1,16 +1,5 @@
 [
   {
-    "id": "NSE_106873454",
-    "source": "NSE",
-    "company": "Smartworks Coworking Spaces Limited",
-    "scrip": "SMARTWORKS",
-    "headline": "Copy of Newspaper Publication",
-    "date": "28-Nov-2026 15:11:03",
-    "url": "https://nsearchives.nseindia.in/corporate/SMARTWORKS_28112026151009_Intimation_NewsPublication.pdf",
-    "summary": "Smartworks Coworking Spaces Limited has notified the Exchange under SEBI Regulation 30 regarding a newspaper publication of a notice of hearing before the Hon'ble NCLT. The announcement serves as an intimation of the published legal notice in accordance with Schedule III requirements.",
-    "saved_at": "2026-11-28T13:23:06.369938"
-  },
-  {
     "id": "NSE_106874125",
     "source": "NSE",
     "company": "Hindware Home Innovation Limited",
@@ -1769,5 +1758,16 @@
     "url": "https://nsearchives.nseindia.in/corporate/GREEN_28122026115639_Intimation_28122026.pdf",
     "summary": "Greenply Industries Limited announced that Singapore's ACRA has issued a Certificate of Confirmation of Amalgamation dated December 28, 2026, confirming the merger of Greenply Holdings Pte. Ltd. into Greenply Global Trading Pte. Ltd. (formerly Greenply Alkemal (Singapore) Pte. Ltd.). The amalgamation is effective from December 15, 2026, updating the company's earlier intimation dated July 24, 2026.",
     "saved_at": "2026-12-28T12:15:01.024050"
+  },
+  {
+    "id": "NSE_106901143",
+    "source": "NSE",
+    "company": "IRM Energy Limited",
+    "scrip": "IRMENERGY",
+    "headline": "Amalgamation/Merger",
+    "date": "28-Dec-2026 19:57:19",
+    "url": "https://nsearchives.nseindia.in/corporate/IRMENERGY_28122026195703_Intimationeffectiveofscheme.pdf",
+    "summary": "IRM Energy Limited announced that its Scheme of Amalgamation became effective on December 28, 2026, following filing of the Tribunal Order with the Registrar of Companies, Ahmedabad. Upon effectiveness, 86,70,126 equity shares held by the Transferor Company in the Transferee Company will be cancelled and extinguished, with an equivalent number of shares allotted to the Transferor Company's shareholders, leaving the Company's paid-up capital unchanged. Additionally, the Company's authorised share capital has been increased by Rs. 12,00,00,000 (1,20,00,000 equity shares of Rs. 10 each), with the MOA's capital clause amended accordingly to Rs. 1,02,00,00,000 divided into 6,20,00,000 equity shares and 4,00,00,000 preference shares of Rs. 10 each.",
+    "saved_at": "2026-12-28T22:44:36.693837"
   }
 ]
